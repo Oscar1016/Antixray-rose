@@ -1,0 +1,3 @@
+# Los jar se publican en Releases, no en el repositorio
+descargas/
+*.jar
